@@ -52,6 +52,7 @@ const en = {
     error: "Could not generate the PDF. Please try again.",
     employment: "Employment",
     education: "Education",
+    thesisLink: "Published thesis",
     languages: "Languages",
   },
   certs: {
@@ -178,6 +179,7 @@ const hu: UiStrings = {
     error: "Nem sikerült elkészíteni a PDF-et. Kérlek, próbáld újra.",
     employment: "Szakmai tapasztalat",
     education: "Tanulmányok",
+    thesisLink: "Megjelent szakdolgozat",
     languages: "Nyelvtudás",
   },
   certs: {
@@ -302,6 +304,7 @@ const de: UiStrings = {
     error: "Das PDF konnte nicht erstellt werden. Bitte erneut versuchen.",
     employment: "Berufserfahrung",
     education: "Ausbildung",
+    thesisLink: "Veröffentlichte Masterarbeit",
     languages: "Sprachen",
   },
   certs: {
@@ -426,6 +429,7 @@ const es: UiStrings = {
     error: "No se pudo generar el PDF. Inténtalo de nuevo.",
     employment: "Experiencia profesional",
     education: "Formación",
+    thesisLink: "Tesis publicada",
     languages: "Idiomas",
   },
   certs: {

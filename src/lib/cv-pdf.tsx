@@ -176,6 +176,11 @@ export function CvDoc({ locale = "en", includePhoto, photoDataUrl }: CvDocProps)
           <View key={i} style={styles.entry} wrap={false}>
             <Text style={styles.entryTitle}>{e.degree}</Text>
             <Text style={styles.entryMeta}>{e.org} · {e.date}</Text>
+            {e.url ? (
+              <Link src={e.url} style={styles.inlineLink}>
+                {t.experience.thesisLink}
+              </Link>
+            ) : null}
           </View>
         ))}
 

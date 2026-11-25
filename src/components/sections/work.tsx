@@ -46,7 +46,10 @@ function buildItems(locale: Locale) {
       name: c.msc.name,
       role: c.msc.role,
       summary: c.msc.summary,
-      links: [{ label: c.msc.linkLabel, href: "/featured/msc-thesis" }],
+      links: [
+        { label: c.msc.linkLabel, href: "/featured/msc-thesis" },
+        { label: "proquest", href: "https://www.proquest.com/docview/3417087814" },
+      ],
       tags: ["ml", "geospatial", "capstone"],
       internal: true,
     },
@@ -121,16 +124,19 @@ function WorkEntry({ item }: { item: WorkItem }) {
       ) : null}
       {item.links.length > 0 ? (
         <p className="font-mono text-xs mb-1 flex flex-wrap gap-x-3">
-          {item.links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              target={item.internal ? undefined : "_blank"}
-              rel={item.internal ? undefined : "noopener noreferrer"}
-            >
-              {l.label} ↗
-            </a>
-          ))}
+          {item.links.map((l) => {
+            const external = item.internal ? /^https?:/.test(l.href) : true;
+            return (
+              <a
+                key={l.href}
+                href={l.href}
+                target={external ? "_blank" : undefined}
+                rel={external ? "noopener noreferrer" : undefined}
+              >
+                {l.label} ↗
+              </a>
+            );
+          })}
         </p>
       ) : null}
       <p className="font-mono text-xs text-[color:var(--color-ink-muted)]">

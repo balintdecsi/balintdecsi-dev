@@ -120,6 +120,13 @@ export function ExperienceSection({ standalone, number = 1 }: { standalone?: boo
               <p className="font-mono text-xs text-[color:var(--color-ink-muted)]">
                 {e.org} · {e.date}
               </p>
+              {e.url ? (
+                <p className="font-mono text-xs mt-1">
+                  <a href={e.url} target="_blank" rel="noopener noreferrer">
+                    {t.thesisLink} ↗
+                  </a>
+                </p>
+              ) : null}
             </div>
           ))}
         </div>

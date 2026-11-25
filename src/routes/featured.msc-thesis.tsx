@@ -76,6 +76,13 @@ function Report() {
         >
           source repo ↗
         </a>
+        {" · "}
+        <a
+          href="https://www.proquest.com/docview/3417087814"
+          className="underline"
+        >
+          published thesis ↗
+        </a>
       </p>
 
       <nav className="font-mono text-xs text-[color:var(--color-ink-muted)] border-y border-[color:var(--color-rule)] py-2 my-4 flex flex-wrap gap-x-4 gap-y-1">
@@ -517,6 +524,14 @@ function Report() {
             className="underline"
           >
             html deck ↗
+          </a>
+          {" · "}
+          Published thesis:{" "}
+          <a
+            href="https://www.proquest.com/docview/3417087814"
+            className="underline"
+          >
+            proquest.com ↗
           </a>
         </p>
       </section>

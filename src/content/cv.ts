@@ -97,10 +97,16 @@ export interface EducationEntry {
   degree: string;
   org: string;
   date: string;
+  url?: string;
 }
 
 export const education: EducationEntry[] = [
-  { degree: "MS Business Analytics", org: "Central European University", date: "2025 — 2026" },
+  {
+    degree: "MS Business Analytics",
+    org: "Central European University",
+    date: "2025 — 2026",
+    url: "https://www.proquest.com/docview/3417087814",
+  },
 
   { degree: "BS Molecular Bionics", org: "University of Szeged", date: "2016 — 2020" },
   { degree: "Exchange — Biomedical Engineering", org: "Universidad CES, Colombia", date: "2019" },
@@ -180,6 +186,7 @@ export const selectedProjects: SelectedProject[] = [
     links: [
       { label: "report", href: "https://balintdecsi.dev/featured/msc-thesis" },
       { label: "github", href: "https://github.com/balintdecsi/ceu-public-thesis" },
+      { label: "proquest", href: "https://www.proquest.com/docview/3417087814" },
     ],
   },
   {
